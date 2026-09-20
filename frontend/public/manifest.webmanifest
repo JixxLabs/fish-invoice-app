@@ -1,0 +1,19 @@
+{
+  "name": "Fish Invoice",
+  "short_name": "Fish Invoice",
+  "description": "Fish Invoice billing management app",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f4f7fb",
+  "theme_color": "#020617",
+  "icons": [
+    {
+      "src": "/icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
