@@ -94,3 +94,4 @@ Do not commit `.env`.
 ## Notes
 
 This is a complete working MVP, but for a public production deployment you should add authentication, role-based access, audit logs, backups, rate limiting, and object storage for uploaded logos.
+"# fish-invoice-app" 
