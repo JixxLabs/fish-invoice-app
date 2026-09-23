@@ -2,7 +2,8 @@ import { useEffect, useMemo, useRef, useState } from "react"
 import html2canvas from "html2canvas"
 import { Plus, Trash2, Settings, Fish as FishIcon, FileText, LayoutDashboard, Download, Eye, Save, RefreshCw, X, ChevronDown, Smartphone } from "lucide-react"
 
-const API = import.meta.env.VITE_API_URL || "http://localhost:8000/api"
+//const API = import.meta.env.VITE_API_URL || "http://localhost:8000/api"
+const API = "https://fish-invoice-app-2.onrender.com/api"
 
 type Fish = { id:number; name:string; price_per_kg:number; active:number }
 type SettingsType = { id:number; shop_name:string; logo_url?:string; address?:string; phone?:string; email?:string; header_text?:string; footer_text?:string }
